@@ -1,8 +1,10 @@
-## CPE476 Assignments and reference
+### CPE476 Assignments and reference
 
 [**Assignment 0**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-0#assignment-0)
+
 Assignment 1
+
 Assignment 2
 
-# Important links
+### Important links
 
