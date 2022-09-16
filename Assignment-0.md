@@ -19,13 +19,20 @@ catkin_init_workspace
 Before continuing, we should run a few commands to properly setup our environment.
 ```
 # This command will add our ROS environment variables, and we should use it every time we use ROS
+
 source /opt/ros/noetic/setup.zsh
+
 # This next command will setup our workspace variables
+
 source ~/ros_ws/devel/setup.zsh
+
 # We can make our lives easier by shortening the command for future use with the following lines
+
 # echo "source /opt/ros/noetic/setup.zsh" >> ~/.zshrc
 # echo "source ~/ros_ws/devel/setup.zsh" >> ~/.zshrc
+
 # Now every time we want to setup our environment before running in ROS we can use this command
+
 # source ~/.zshrc
 ``` 
 
