@@ -36,6 +36,10 @@ source ~/ros_ws/devel/setup.zsh
 # source ~/.zshrc
 ``` 
 
+Now that our workspace is created we can create our first package.
 
+```
+catkin_create_pkg hello_world std_msgs roscpp
+```
 
 
