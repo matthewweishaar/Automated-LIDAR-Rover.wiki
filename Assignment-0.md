@@ -74,7 +74,7 @@ Save the file, and before we can run hello_world, we can make a couple changes t
 
 ![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_0/images/Image0.png)
 
-In this case we want to allow our package to be built into an executable.
+These changes should be made in the CMakeLists.txt in order to make our file into an executable.
 ```
 ## Declare a C++ executable
 add_executable(hello_world_node src/hello_world_node.cpp)
@@ -85,3 +85,28 @@ target_link_libraries(hello_world_node
 )
 ```
 
+We are almost ready, just a couple more commands before we are ready to run our program.
+```
+cd ~/ros_ws/
+catkin_make
+```
+
+Assuming there are not any errors and we have been informed of our program being built, we are good to go.
+
+
+To get ready to run the program, open two terminals and input the following commands.
+
+**Terminal 1**
+```
+roscore
+```
+
+
+**Terminal 2**
+```
+rosrun hello_world hello_world_node
+```
+
+You should get the following results:
+
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_0/images/Image1.png)
