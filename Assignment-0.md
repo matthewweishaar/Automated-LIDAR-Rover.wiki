@@ -68,5 +68,16 @@ int main(int argc, char **argv){
 }
 ```
 
-Save the file, and before
+Save the file, and before we can run hello_world, we can make a couple changes to the CMakeLists.txt file if needed.
+
+In this case we want to allow our package to be built into an executable.
+```
+## Declare a C++ executable
+add_executable(hello_world_node src/hello_world_node.cpp)
+
+## Specify libraries to link a library or executable target against
+target_link_libraries(hello_world_node
+  ${catkin_LIBRARIES}
+)
+```
 
