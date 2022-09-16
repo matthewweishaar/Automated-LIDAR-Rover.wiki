@@ -70,6 +70,9 @@ int main(int argc, char **argv){
 
 Save the file, and before we can run hello_world, we can make a couple changes to the CMakeLists.txt file if needed.
 
+** Your architecture should look similar to this at the moment **
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_0/images/Image0.png)
+
 In this case we want to allow our package to be built into an executable.
 ```
 ## Declare a C++ executable
