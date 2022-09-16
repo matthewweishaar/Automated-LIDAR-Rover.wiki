@@ -42,4 +42,10 @@ Now that our workspace is created we can create our first package.
 catkin_create_pkg hello_world std_msgs roscpp
 ```
 
+Next we move into the directory
+```
+cd hello_world/src
+```
+
+Now
 
