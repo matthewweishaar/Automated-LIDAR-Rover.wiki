@@ -16,7 +16,7 @@ mkdir -p ros_ws/src
 catkin_init_workspace
 ```
 
-Before continuing, we should run a few commands to properly setup our environment.
+Before continuing, we should run a few commands in a terminal to properly setup our environment.
 ```
 # This command will add our ROS environment variables, and we should use it every time we use ROS
 
@@ -42,10 +42,31 @@ Now that our workspace is created we can create our first package.
 catkin_create_pkg hello_world std_msgs roscpp
 ```
 
-Next we move into the directory
+Next we move into the directory.
 ```
 cd hello_world/src
 ```
 
-Now
+Open up a text editor program and it is time to create our program file.
+
+**Create hello_world_node.cpp in the src folder and copy-paste the following**
+```
+#include "ros/ros.h"
+int main(int argc, char **argv){
+ // Announce this program to the ROS master as a "node" called "hello_world_node"
+ ros::init(argc, argv, "hello_world_node");
+ // Start the node resource managers (communication, time, etc)
+ ros::start();
+ // Broadcast a simple log message
+ ROS_INFO_STREAM("Hello, world!");
+ // Process ROS callbacks until receiving a SIGINT (ctrl-c)
+ ros::spin();
+ // Stop the node's resources
+ ros::shutdown();
+ // Exit tranquilly
+ return 0;
+}
+```
+
+Save the file, and before
 
