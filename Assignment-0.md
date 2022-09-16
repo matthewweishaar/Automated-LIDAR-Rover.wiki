@@ -109,4 +109,4 @@ rosrun hello_world hello_world_node
 
 You should get the following results:
 
-![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_0/images/Image1.png)
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_0/images/image1.png)
