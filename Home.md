@@ -6,7 +6,7 @@
 
 [**Assignment 2**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
-Assignment 3
+[**Assignment 3**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-3)
 
 Assignment 4
 
