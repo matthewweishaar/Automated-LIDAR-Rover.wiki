@@ -27,7 +27,7 @@ We will need the Teensy, the motors, and a motor driver board.
 
 Once finished, it should look something like this:
 
-![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_2/Images/robot.png)
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_2/Images/robot.jpg)
 
 Be careful with the connections as we do not want to fry the Teensy.
 
