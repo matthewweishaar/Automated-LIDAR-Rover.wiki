@@ -6,6 +6,14 @@
 
 [**Assignment 2**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
+Assignment 3
+
+Assignment 4
+
+Assignment 5
+
+Assignment 6
+
 ### Important links
 
 [Google Codelabs](https://codelabs.developers.google.com/)
