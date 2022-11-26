@@ -103,6 +103,7 @@ delay(1000);
 
 We can also make the robot move in circles by making one wheel move slower than the other
 ```
+//one wheel moves slower causing the robot to move in a circular motion
 motor.dcMotorRun(MOTOR_CHA, -200);
 motor.dcMotorRun(MOTOR_CHB, -100);
 delay(1000);
