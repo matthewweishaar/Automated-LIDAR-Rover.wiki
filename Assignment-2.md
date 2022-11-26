@@ -3,7 +3,7 @@
 
 Before starting, you should install Visual Studio Code along with the PlatformIO extension. 
 
-IMAGE platformio
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_2/Images/platformio.png)
 
 Once that is installed we need to make sure we can use the Teensy.
 
@@ -17,7 +17,7 @@ https://www.pjrc.com/teensy/loader_linux.html
 Once that is installed you should be able to see the Teensy loader, this will pop up every time 
 we try to program the Teensy.
 
-IMAGE teensy
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_2/Images/teensy.png)
 
 ## Hardware Setup
 
@@ -27,7 +27,7 @@ We will need the Teensy, the motors, and a motor driver board.
 
 Once finished, it should look something like this:
 
-IMAGE robot
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_2/Images/robot.png)
 
 Be careful with the connections as we do not want to fry the Teensy.
 
@@ -39,6 +39,8 @@ phone charger will not work and you will have a lot of heartache trying to get t
 In order to run our code we need to setup our project.
 
 Create a project by accessing the PlatformIO icon on the right and selecting "New Project"
+
+### Code
 
 Name this project Motor_Test, select Teensy 4.1 as the device, Arduino Framework, and paste the following code into main.cpp
 ```
