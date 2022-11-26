@@ -91,6 +91,8 @@ upload_port = /dev/ttyACM0
 
 If all is working correctly we will be able to upload our code onto the Teensy by choosing "Upload" on the bottom left of Visual Studio.
 
+[Motor Example](https://youtube.com/shorts/ca3uR1HsBI4)
+
 This code will move the setup backward, stop it, move it forward, stop it, then repeat.
 
 Keep in mind with our current setup negative values will move us forward while positive values will move backwards.
