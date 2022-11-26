@@ -4,7 +4,7 @@
 
 [**Assignment 1**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-1)
 
-Assignment 2
+[**Assignment 2**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
 ### Important links
 
