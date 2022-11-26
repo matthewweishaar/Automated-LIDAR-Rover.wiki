@@ -10,7 +10,7 @@
 
 Assignment 4
 
-Assignment 5
+[**Assignment 5**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
 
 Assignment 6
 
