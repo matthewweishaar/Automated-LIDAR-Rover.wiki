@@ -59,30 +59,52 @@ void setup() {
 void loop() {
     // drive 2 dc motors at speed=255, clockwise
     Serial.println("run at speed=255");
-    motor.dcMotorRun(MOTOR_CHA, -255);
-    motor.dcMotorRun(MOTOR_CHB, -255);
-    //delay(900);
+    motor.dcMotorRun(MOTOR_CHA, 255);
+    motor.dcMotorRun(MOTOR_CHB, 255);
+    delay(900);
 
     // brake
-    //Serial.println("brake");
-    //motor.dcMotorBrake(MOTOR_CHA);
-    //motor.dcMotorBrake(MOTOR_CHB);
-    //delay(1000);
+    Serial.println("brake");
+    motor.dcMotorBrake(MOTOR_CHA);
+    motor.dcMotorBrake(MOTOR_CHB);
+    delay(1000);
 
     // drive 2 dc motors at speed=200, anticlockwise
-    //Serial.println("run at speed=-200");
-    //motor.dcMotorRun(MOTOR_CHA, 200);
-    //motor.dcMotorRun(MOTOR_CHB, -200);
-    //delay(1000);
+    Serial.println("run at speed=-200");
+    motor.dcMotorRun(MOTOR_CHA, 200);
+    motor.dcMotorRun(MOTOR_CHB, -200);
+    delay(1000);
 
     // stop 2 motors
-    //Serial.println("stop");
-    //motor.dcMotorStop(MOTOR_CHA);
-    //motor.dcMotorStop(MOTOR_CHB);
-    //delay(1000);
+    Serial.println("stop");
+    motor.dcMotorStop(MOTOR_CHA);
+    motor.dcMotorStop(MOTOR_CHB);
+    delay(1000);
 }
 ```
+Edit the platformio.ini by adding the following line based on the port the Teensy is plugged into:
+```
+upload_port = /dev/ttyACM0
+```
 
+If all is working correctly we will be able to upload our code onto the Teensy by choosing "Upload" on the bottom left of Visual Studio.
 
+This code will move the setup backward, stop it, move it forward, stop it, then repeat.
 
+Keep in mind with our current setup negative values will move us forward while positive values will move backwards.
+
+We can alter how it will move, such as giving it a square motion with the following alteration to the third block
+```
+//this will turn the robot in place, one wheel moves forward while the other moves back
+motor.dcMotorRun(MOTOR_CHA, 200); 
+motor.dcMotorRun(MOTOR_CHB, -200);
+delay(1000);
+```
+
+We can also make the robot move in circles by making one wheel move slower than the other
+```
+motor.dcMotorRun(MOTOR_CHA, -200);
+motor.dcMotorRun(MOTOR_CHB, -100);
+delay(1000);
+```
 
