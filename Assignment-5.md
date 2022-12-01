@@ -16,11 +16,11 @@ This version of Ubuntu comes pre-installed with OpenCV, PyTorch, and Torchvision
 
 Once that is finished flash the image to the MicroSD card using [Imager](https://www.raspberrypi.com/software/) or [balenaEtcher](https://www.balena.io/etcher/).
 
-imageIMAGER_INSTALL
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_5/Images/imager_install.PNG)
 
 Select the file JetsonNanoUb20_2.img.xz (Do not unpack, flash program will do that for you) and select the MicroSD for installation. 
 
-imageFLASHING
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_5/Images/flashing.PNG)
 
 This will take about 30 minutes.
 
