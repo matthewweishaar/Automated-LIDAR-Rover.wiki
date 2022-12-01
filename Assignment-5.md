@@ -12,6 +12,8 @@ Download the image from here:
 https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
 ```
 
+This version of Ubuntu comes pre-installed with OpenCV, PyTorch, and Torchvision.
+
 Once that is finished flash the image to the MicroSD card using [Imager](https://www.raspberrypi.com/software/) or [balenaEtcher](https://www.balena.io/etcher/).
 
 imageIMAGER_INSTALL
@@ -21,3 +23,18 @@ Select the file JetsonNanoUb20_2.img.xz (Do not unpack, flash program will do th
 imageFLASHING
 
 This will take about 30 minutes.
+
+## After flashing
+
+Place the MicroSD into the MicroSD slot on your Jetson Nano.
+
+After booting, you should be sent to the Desktop with an Nvidia background image. The terminal name should be jetson@nano.
+
+## ROS installation
+
+To install ROS head to:
+```
+http://wiki.ros.org/ROS/Installation
+```
+
+Follow the instructions and you should be good to go.
