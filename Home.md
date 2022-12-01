@@ -8,7 +8,7 @@
 
 [**Assignment 3**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-3)
 
-Assignment 4
+[**Assignment 4**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
 
 [**Assignment 5**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
 
