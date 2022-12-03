@@ -37,4 +37,4 @@ To install ROS head to:
 http://wiki.ros.org/ROS/Installation
 ```
 
-Follow the instructions and you should be good to go.
+Follow the instructions for installation and you should be good to go.
