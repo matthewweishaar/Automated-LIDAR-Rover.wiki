@@ -12,9 +12,10 @@
 
 [**Assignment 5**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
 
-Assignment 6
+[**Assignment 6**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-6)
 
 ### Important links
 
 [Google Codelabs](https://codelabs.developers.google.com/)
 
+[ROS](wiki.ros.org)
