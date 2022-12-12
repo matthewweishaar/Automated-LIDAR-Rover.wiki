@@ -21,6 +21,8 @@ Once that is finished, go to the GitHub and download the file.
 https://github.com/venki666/CpE476_demos/tree/master/2022/robot-firmwares/wheel_Claibration_Test
 ```
 
+Run wheel calibration in order to find out the amount of ticks each wheel is. Do this by running and programming the Teensy and manually turning the wheel a full 360 degrees and then mark down the resulting number. For the wheels provided, my numbers were 147 for the right wheel and 148 for the left.
+
 ## BNO055 IMU
 
 ### Wiring
