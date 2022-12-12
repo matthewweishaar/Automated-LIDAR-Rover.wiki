@@ -16,3 +16,4 @@ Run turtlesim in another terminal
 rosrun turtlesim turtlesim_node
 ```
 
+## Difference between PI and PID
