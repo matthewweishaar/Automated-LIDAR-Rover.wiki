@@ -88,6 +88,8 @@ Test keyboard controls
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
 
+**image_Keyboard**
+
 ### Joystick
 
 Another possible method of control to move the rover is to use a joystick. This will have a few more steps to get working but will be able to give more accurate movements with a larger range of motion.
