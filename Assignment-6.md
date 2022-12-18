@@ -29,6 +29,8 @@ export ROS_MASTER_URI=http://[JETSON_IP]:11311
 
 ## Testing the Wheels
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JlLUp8I7qOo/0.jpg)](https://www.youtube.com/watch?v=JlLUp8I7qOo)
+
 ## Lidar Testing
 
 ## Joystick
