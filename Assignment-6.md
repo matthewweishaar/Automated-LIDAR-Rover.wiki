@@ -54,6 +54,12 @@ roslaunch rplidar_ros rplidar.launch
 
 [![RPLIDAR Scan Demo](https://img.youtube.com/vi/dv4cDbLnFnI/0.jpg)](https://youtube.com/shorts/dv4cDbLnFnI)
 
+If there any issues such as a buffer overflow error, it can be fixed with the following command
+```
+sudo chmod 777 /dev/ttyUSB0
+```
+
+
 ## Movement Options
 
 ### Keyboard
