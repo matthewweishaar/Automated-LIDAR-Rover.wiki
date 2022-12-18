@@ -33,6 +33,7 @@ export ROS_MASTER_URI=http://[JETSON_IP]:11311
 roscore #Terminal 1
 roslaunch nox nox_bringup.launch #Terminal 2
 rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[2.0,0.0,0.0]' '[0.0,0.0,0.0]' #Terminal 3
+```
 
 ## Lidar Testing
 
