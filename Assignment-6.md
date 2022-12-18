@@ -42,7 +42,9 @@ roslaunch rplidar_ros rplidar.launch
 ```
 
 
-## Joystick
+## Movement Options
+
+### Keyboard
 
 Install teleop
 ```
@@ -54,7 +56,7 @@ Test keyboard controls
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
 
-
+### Joystick
 
 ## Final Construction
 
@@ -62,20 +64,29 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 
 IMAGE_FIRSTLEVEL
 
-Description of bottom
+On the first level there is the motor driver, Teensy, DC to DC converter to step the voltage from 7.2V to 5V to be used with the Jetson Nano, board to spread the 5V for other uses, and on the bottom there are the motors and encoders along with the battery bank outputting 7.2V.
 
 ### Middle level
 
 IMAGE_SECONDLEVEL
 
-Description of middle
+The middle level is dedicated to the Jetson Nano and any periphery connected to it. 
 
 ### Top level
 
 IMAGE_THIRDLEVEL
 
-Description of top
+On the top level there is the Slamtec RPLIDAR unit unobstructed for accurate scanning.
 
 ### Operation
+
+In the below video we have a demonstration of the robot moving along with the mapping function. It showcases the following code being executed along with a visual demonstration of a couple movement commands mapping the area.
+
+```
+# Code ran in the video
+roslaunch nox nox_bringup.launch #allow for motor control and rplidar initialization
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py #allow for wheel control through keyboard
+roslaunch hector_slam_launch tutorial0.launch #launches rviz with mapping functionality
+```
 
 [![Working Demo](https://img.youtube.com/vi/0WdFH4JEdvY/0.jpg)](https://www.youtube.com/watch?v=0WdFH4JEdvY)
