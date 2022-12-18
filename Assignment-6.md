@@ -89,7 +89,9 @@ The middle level is dedicated to the Jetson Nano and any periphery connected to 
 
 On the top level there is the Slamtec RPLIDAR unit unobstructed for accurate scanning.
 
-### Complete Construction
+### Power on Demonstration
+
+Below is a video that demonstrates how the battery pack powers the entire system, eliminating the need for any plugs connecting to the wall or to a laptop, the rover is now completely portable as long as it is within internet range.
 
 [![Demo of complete construction](https://img.youtube.com/vi/-GP1RlvNkgg/0.jpg)](https://youtube.com/shorts/-GP1RlvNkgg)
 
