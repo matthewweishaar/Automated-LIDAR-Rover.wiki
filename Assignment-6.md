@@ -52,6 +52,7 @@ rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[2.0,0.0,0.0]' '[0.0,0.0,0.0
 roslaunch rplidar_ros rplidar.launch
 ```
 
+[![Demo of complete construction](https://img.youtube.com/vi/dv4cDbLnFnI/0.jpg)](https://youtube.com/shorts/dv4cDbLnFnI)
 
 ## Movement Options
 
