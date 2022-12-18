@@ -27,7 +27,16 @@ export ROS_IP=[HOST_IP]
 export ROS_MASTER_URI=http://[JETSON_IP]:11311
 ```
 
+After doing this you can remotely connect to your Jetson Nano from your host machine using this command and entering the Jetson Nano password if applicable. (If installed from [Assignment 5](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5) the password will be "jetson").
+```
+ssh jetson@[JETSON_IP]
+```
+
 ## Testing the Wheels
+
+First off be sure to correctly connect the encoder as mentioned in [Assignment 4](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
+
+image_ENCODER
 
 ```
 roscore #Terminal 1
