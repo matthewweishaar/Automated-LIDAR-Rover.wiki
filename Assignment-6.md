@@ -38,7 +38,7 @@ Once set up we can set the Jetson Nano to do a lot of the heavy lifting for all 
 
 First off be sure to correctly connect the encoder as mentioned in [Assignment 4](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
 
-**image_ENCODER**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/motor_encoder.PNG)
 
 ```
 roscore #Terminal 1
@@ -62,7 +62,7 @@ roslaunch rplidar_ros rplidar.launch
 
 We can visualize this scan data by opening rviz on our host machine by typing _rviz_ into the terminal and inputting the following settings.
 
-**image_RVIZSETTINGS**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/rviz_settings.png)
 
 If working properly, it will result in the following visual, move the Lidar around 
 
@@ -88,7 +88,7 @@ Test keyboard controls
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
 
-**image_Keyboard**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/teleop_keyboard.PNG)
 
 ### Joystick
 
@@ -98,7 +98,7 @@ First off we need to be able to connect the controller through Bluetooth to our 
 
 To be able to connect the controller, you need to hold the SHARE button and then while still holding that button, hold the PS button until the top starts flashing, the buttons are highlighted below.
 
-**image_PS_CONTROLLER**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/ps4_bt_connect.PNG)
 
 Once connected properly, we can install the software needed in order to accept commands from the controller into ROS.
 ```
@@ -115,19 +115,20 @@ rosrun joy joy_node dev:=/dev/input/js0
 
 ### Bottom level
 
-**IMAGE_FIRSTLEVEL**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/bottom_level.png)
 
 On the first level there is the motor driver, Teensy, DC to DC converter to step the voltage from 7.2V to 5V to be used with the Jetson Nano, board to spread the 5V for other uses, and on the bottom there are the motors and encoders along with the battery bank outputting 7.2V.
 
 ### Middle level
 
-**IMAGE_SECONDLEVEL**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/middle_level_side.png)
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/middle_level_top.png)
 
 The middle level is dedicated to the Jetson Nano and any periphery connected to it. 
 
 ### Top level
 
-**IMAGE_THIRDLEVEL**
+![](https://github.com/matthewweishaar/CPE476/blob/master/Assignment_6/top_level.png)
 
 On the top level there is the Slamtec RPLIDAR unit unobstructed for accurate scanning.
 
