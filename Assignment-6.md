@@ -90,6 +90,25 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 
 ### Joystick
 
+Another possible method of control to move the rover is to use a joystick. This will have a few more steps to get working but will be able to give more accurate movements with a larger range of motion.
+
+First off we need to be able to connect the controller through Bluetooth to our host machine if capable. We will be using a PS4 controller in our demonstration.
+
+To be able to connect the controller, you need to hold the SHARE button and then while still holding that button, hold the PS button until the top starts flashing, the buttons are highlighted below.
+
+**image_PS_CONTROLLER**
+
+Once connected properly, we can install the software needed in order to accept commands from the controller into ROS.
+```
+sudo apt-get install ros-noetic-teleop-twist-joy
+```
+
+We can test the joystick by running the following
+```
+rosrun joy_teleop joy_teleop.py
+rosrun joy joy_node dev:=/dev/input/js0
+```
+
 ## Final Construction
 
 ### Bottom level
@@ -110,13 +129,20 @@ The middle level is dedicated to the Jetson Nano and any periphery connected to 
 
 On the top level there is the Slamtec RPLIDAR unit unobstructed for accurate scanning.
 
-### Power on Demonstration
+### Power-on Demonstration
 
 Below is a video that demonstrates how the battery pack powers the entire system, eliminating the need for any plugs connecting to the wall or to a laptop, the rover is now completely portable as long as it is within internet range.
 
 [![Demo of complete construction](https://img.youtube.com/vi/-GP1RlvNkgg/0.jpg)](https://youtube.com/shorts/-GP1RlvNkgg)
 
 ### Operation
+
+In order to get the rover working, we will be using files from [this](https://github.com/venki666/CpE476_demos) GitHub, specifically the [nox](https://github.com/venki666/CpE476_demos/tree/master/2022ros_ws/nox) folder to run and grab launch files from.
+
+Be sure to install hector slam using the following command
+```
+sudo apt-get install ros-noetic-hector-slam
+```
 
 In the below video we have a demonstration of the robot moving along with the mapping function. It showcases the following code being executed along with a visual demonstration of a couple movement commands mapping the area.
 
