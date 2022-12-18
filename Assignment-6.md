@@ -58,4 +58,22 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 
 ## Final Construction
 
+### Bottom level
 
+IMAGE_FIRSTLEVEL
+
+Description of bottom
+
+### Middle level
+
+IMAGE_SECONDLEVEL
+
+Description of middle
+
+### Top level
+
+IMAGE_THIRDLEVEL
+
+Description of top
+
+### Operation
