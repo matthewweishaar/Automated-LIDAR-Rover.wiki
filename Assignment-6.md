@@ -29,11 +29,31 @@ export ROS_MASTER_URI=http://[JETSON_IP]:11311
 
 ## Testing the Wheels
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JlLUp8I7qOo/0.jpg)](https://www.youtube.com/watch?v=JlLUp8I7qOo)
+```
+roscore #Terminal 1
+roslaunch nox nox_bringup.launch #Terminal 2
+rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[2.0,0.0,0.0]' '[0.0,0.0,0.0]' #Terminal 3
 
 ## Lidar Testing
 
+```
+roslaunch rplidar_ros rplidar.launch
+```
+
+
 ## Joystick
+
+Install teleop
+```
+sudo apt-get install ros-noetic-teleop-twist-keyboard
+```
+
+Test keyboard controls
+```
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py
+```
+
+
 
 ## Final Construction
 
