@@ -32,11 +32,13 @@ After doing this you can remotely connect to your Jetson Nano from your host mac
 ssh jetson@[JETSON_IP]
 ```
 
+Once set up we can set the Jetson Nano to do a lot of the heavy lifting for all elements of ROS that would not need a graphical output. The Jetson Nano would not be impeded by having to display a GUI and would be free to allocate all resources into ROS execution.
+
 ## Testing the Wheels
 
 First off be sure to correctly connect the encoder as mentioned in [Assignment 4](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
 
-image_ENCODER
+**image_ENCODER**
 
 ```
 roscore #Terminal 1
@@ -71,21 +73,25 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 
 ### Bottom level
 
-IMAGE_FIRSTLEVEL
+**IMAGE_FIRSTLEVEL**
 
 On the first level there is the motor driver, Teensy, DC to DC converter to step the voltage from 7.2V to 5V to be used with the Jetson Nano, board to spread the 5V for other uses, and on the bottom there are the motors and encoders along with the battery bank outputting 7.2V.
 
 ### Middle level
 
-IMAGE_SECONDLEVEL
+**IMAGE_SECONDLEVEL**
 
 The middle level is dedicated to the Jetson Nano and any periphery connected to it. 
 
 ### Top level
 
-IMAGE_THIRDLEVEL
+**IMAGE_THIRDLEVEL**
 
 On the top level there is the Slamtec RPLIDAR unit unobstructed for accurate scanning.
+
+### Complete Construction
+
+[![Demo of complete construction](https://img.youtube.com/vi/-GP1RlvNkgg/0.jpg)](https://youtube.com/shorts/-GP1RlvNkgg)
 
 ### Operation
 
