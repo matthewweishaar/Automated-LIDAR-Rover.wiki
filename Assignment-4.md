@@ -8,7 +8,7 @@ No two wheels are exactly the same, to account for this we are going to use the 
 
 This is the layout of the pins.
 
-imageMOTOR_LAYOUT
+![](https://github.com/matthewweishaar/CPE476/tree/master/Assignment_4)
 
 We are going to be connecting A and B to the appropriate pins on our motor driver board. 
 
