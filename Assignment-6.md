@@ -26,3 +26,13 @@ Do the same set of instructions on the host machine except edit the following li
 export ROS_IP=[HOST_IP]
 export ROS_MASTER_URI=http://[JETSON_IP]:11311
 ```
+
+## Testing the Wheels
+
+## Lidar Testing
+
+## Joystick
+
+## Final Construction
+
+
