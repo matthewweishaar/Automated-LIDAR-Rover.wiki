@@ -46,11 +46,25 @@ roslaunch nox nox_bringup.launch #Terminal 2
 rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[2.0,0.0,0.0]' '[0.0,0.0,0.0]' #Terminal 3
 ```
 
+Below is a demonstration of the wheels turning properly
+
+[![Wheel Test](https://img.youtube.com/vi/ca3uR1HsBI4/0.jpg)](https://youtube.com/shorts/ca3uR1HsBI4)
+
 ## Lidar Testing
+
+Let's test our Lidar in order to make sure it is scanning accurately and can be used in our mapping program.
+
+After it is properly connected to the laptop we can use the following command to run it.
 
 ```
 roslaunch rplidar_ros rplidar.launch
 ```
+
+We can visualize this scan data by opening rviz on our host machine by typing _rviz_ into the terminal and inputting the following settings.
+
+**image_RVIZSETTINGS**
+
+If working properly, it will result in the following visual, move the Lidar around 
 
 [![RPLIDAR Scan Demo](https://img.youtube.com/vi/dv4cDbLnFnI/0.jpg)](https://youtube.com/shorts/dv4cDbLnFnI)
 
