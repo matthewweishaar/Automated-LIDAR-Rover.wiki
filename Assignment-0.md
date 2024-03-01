@@ -1,4 +1,4 @@
-## ROS Node Example - Assignment 0
+## ROS Node Example - Part 0
 ### Hello World
 
 First off we will create and initialize our workspace.
