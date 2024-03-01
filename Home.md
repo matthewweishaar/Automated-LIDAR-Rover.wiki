@@ -10,7 +10,7 @@
 
 [**Part 4 - ROS component implementation**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
 
-[**Assignment 5**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
+[**Part 5 - Installing Ubuntu 20.04 onto the Jetson Nano**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
 
 [**Assignment 6**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-6)
 
