@@ -12,7 +12,7 @@
 
 [**Part 5 - Installing Ubuntu 20.04 onto the Jetson Nano**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-5)
 
-[**Assignment 6**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-6)
+[**Part 6 - Final Adjustments and finished product**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-6)
 
 ### Important links
 
