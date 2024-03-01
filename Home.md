@@ -2,7 +2,7 @@
 
 [**Part 0 - Initilizing our workspace**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-0#assignment-0)
 
-[**Assignment 1**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-1)
+[**Part 1 - Using Simulator and Controller Nodes**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-1)
 
 [**Assignment 2**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
