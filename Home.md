@@ -1,4 +1,4 @@
-### CPE476 Assignments
+### LIDAR Rover Process
 
 [**Part 0**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-0#assignment-0)
 
