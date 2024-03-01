@@ -4,7 +4,7 @@
 
 [**Part 1 - Using Simulator and Controller Nodes**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-1)
 
-[**Assignment 2**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
+[**Part 2 - Motor Testing**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
 [**Assignment 3**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-3)
 
