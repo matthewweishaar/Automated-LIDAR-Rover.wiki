@@ -6,7 +6,7 @@
 
 [**Part 2 - Motor Testing**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-2)
 
-[**Assignment 3**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-3)
+[**Part 3 - Turtlesim PI vs PID**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-3)
 
 [**Assignment 4**](https://github.com/matthewweishaar/CPE476/wiki/Assignment-4)
 
